@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.16)  16 DEC 2026 23:37
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.16)  16 DEC 2026 23:59
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -371,15 +371,16 @@ File: error_plot.pdf Graphic file (type pdf)
 <use error_plot.pdf>
 Package pdftex.def Info: error_plot.pdf  used on input line 31.
 (pdftex.def)             Requested size: 484.20988pt x 349.7301pt.
-<spheres_plot.pdf, id=7, 552.66234pt x 555.10916pt>
-File: spheres_plot.pdf Graphic file (type pdf)
-<use spheres_plot.pdf>
-Package pdftex.def Info: spheres_plot.pdf  used on input line 42.
-(pdftex.def)             Requested size: 484.20988pt x 486.35458pt.
 [1
 
 {/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map} <./error_plot.pdf>]
-[2 <./spheres_plot.pdf>] (./gravelle_HW6.aux)
+<spheres_plot.pdf, id=63, 552.66234pt x 555.10916pt>
+File: spheres_plot.pdf Graphic file (type pdf)
+<use spheres_plot.pdf>
+Package pdftex.def Info: spheres_plot.pdf  used on input line 44.
+(pdftex.def)             Requested size: 484.20988pt x 486.35458pt.
+
+[2 <./spheres_plot.pdf>] [3] (./gravelle_HW6.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
@@ -388,13 +389,13 @@ Package rerunfilecheck Info: File `gravelle_HW6.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 9501 strings out of 476182
- 145495 string characters out of 5795594
+ 9503 strings out of 476182
+ 145516 string characters out of 5795594
  1929975 words of memory out of 5000000
- 31405 multiletter control sequences out of 15000+600000
- 562875 words of font info for 54 fonts, out of 8000000 for 9000
+ 31406 multiletter control sequences out of 15000+600000
+ 563182 words of font info for 55 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
- 75i,8n,79p,525b,514s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,8n,79p,643b,439s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></us
 r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb></usr/shar
 e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/share/texli
@@ -403,12 +404,13 @@ f-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texlive/texmf-dist/
 fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/share/texlive/texmf-dist/fonts/ty
 pe1/public/amsfonts/cm/cmr8.pfb></usr/share/texlive/texmf-dist/fonts/type1/publ
 ic/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/ams
-fonts/cm/cmtt10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/
-cm/cmtt12.pfb>
-Output written on gravelle_HW6.pdf (2 pages, 1018142 bytes).
+fonts/cm/cmsy8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/c
+m/cmtt10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt
+12.pfb>
+Output written on gravelle_HW6.pdf (3 pages, 1034421 bytes).
 PDF statistics:
- 158 PDF objects out of 1000 (max. 8388607)
- 70 compressed objects within 1 object stream
- 6 named destinations out of 1000 (max. 500000)
+ 171 PDF objects out of 1000 (max. 8388607)
+ 80 compressed objects within 1 object stream
+ 7 named destinations out of 1000 (max. 500000)
  11 words of extra memory for PDF output out of 10000 (max. 10000000)
 

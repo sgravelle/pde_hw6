@@ -36,10 +36,16 @@ I calculated the FEM solution for mesh refinements $N=0$ through $N=5$, where $N
 %%===========================================
 \subsection*{Problem 2}
 
+I computed the eigenvectors of the discrete Laplacian, $L=M^{-1}S$, using the mass and stiffness matrices from the $N=4$ solution (a mesh of 2562 vertices). The plot below shows the first nine eigenvectors, corresponding to the nine eigenvalues of least magnitude. Each eigenvalue is a function defined on the surface of a sphere; in the plot below, the radius at any given angle is the magnitude of the eigenfunction at that angle, while the color is the signed value of the eigenfunction.
 
+These eigenfunctions are the first nine spherical harmonics: one with $\ell=0$, three with $\ell=1$, and five with $\ell=2$. Each has eigenvalue $-\ell(\ell+1)$.
 
 \begin{center}
 \includegraphics[width=\textwidth]{spheres_plot.pdf}
 \end{center}
+
+\newpage
+%%===========================================
+\textbf{AI Disclose:} I used Claude (Sonnet and Opus) to help create plots and to translate MATLAB code snippets provided in the assignment to Python. All mathematical work and mathematically substantive code is mine, with one exception. In problem 2, Claude brought to my attention a more efficient way to solve for eigenvalues: using the shift-invert mode with \texttt{scipy.sparse.linalg.eigsh}. I read the description of this method at \url{https://docs.scipy.org/doc/tutorial/arpack.html} and implemented it to find the eigenvalues much more quickly than with a more basic eigenvalue solver.
 
 \end{document}
