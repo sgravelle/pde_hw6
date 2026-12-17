@@ -7,6 +7,7 @@
 \usepackage{amsmath}
 %\usepackage{wrapfig}
 %\usepackage{physics}
+\usepackage{hyperref}
 
 \begin{document}
 
@@ -20,7 +21,11 @@ Numerical PDEs Homework \#6 (the last one)\\
 
 \subsection*{Problem 1}
 
+I solved the Poisson equation on the surface of a sphere:
+\[\nabla^2 u = -2\cos(\theta)\]
+using a finite element method. I used an icosphere mesh from the Python library \texttt{Trimesh}\footnote{Documentation: \url{https://trimesh.org/trimesh.creation.html\#trimesh.creation.icosphere}}.
 
+I calculated the FEM solution for mesh refinements $N=0$ through $N=5$, where $N=0$ is the icosahedron and each $N>0$ is the number of times the mesh has been subdivided. $N=5$ is a mesh with $10 242$ vertices. I calculated the $L^2$ norm error against the manufactured solution, $u= \cos(\theta)$. The log-log plot below shows this error, $||u_{exact}-u_{FEM}||^2$, versus the minimum edge length for each refinement. From this plot we can see that second order convergence is achieved.
 
 \begin{center}
 \includegraphics[width=\textwidth]{error_plot.pdf}
